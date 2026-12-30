@@ -403,8 +403,8 @@ catalogs:
       specifier: ^0.9.1
       version: 0.9.1
     hono:
-      specifier: ^4.13.13
-      version: 4.13.13
+      specifier: ^4.13.26
+      version: 4.13.28
     hono-sessions:
       specifier: ^0.8.1
       version: 0.8.1
@@ -898,10 +898,10 @@ importers:
         version: 37.3.11
       '@hono/oauth-providers':
         specifier: catalog:hono
-        version: 0.9.1(hono@4.13.13)
+        version: 0.9.1(hono@4.13.28)
       '@hono/zod-validator':
         specifier: catalog:hono
-        version: 0.9.1(hono@4.13.13)(zod@4.6.7)
+        version: 0.9.1(hono@4.13.28)(zod@4.6.7)
       '@hpcc-js/wasm-graphviz':
         specifier: catalog:externals
         version: 1.29.2
@@ -1003,10 +1003,10 @@ importers:
         version: 6.2.1
       hono:
         specifier: catalog:hono
-        version: 4.13.13
+        version: 4.13.28
       hono-sessions:
         specifier: catalog:hono
-        version: 0.8.1(hono@4.13.13)
+        version: 0.8.1(hono@4.13.28)
       import-meta-resolve:
         specifier: ^4.2.0
         version: 4.2.0
@@ -2612,10 +2612,10 @@ importers:
     dependencies:
       '@hono/mcp':
         specifier: catalog:hono
-        version: 0.3.2(@modelcontextprotocol/sdk@1.32.1(supports-color@10.1.0)(zod@4.6.7))(hono-rate-limiter@0.5.3(hono@4.13.13)(unstorage@1.17.5))(hono@4.13.13)(zod@4.6.7)
+        version: 0.3.2(@modelcontextprotocol/sdk@1.32.1(supports-color@10.1.0)(zod@4.6.7))(hono-rate-limiter@0.5.3(hono@4.13.28)(unstorage@1.17.5))(hono@4.13.28)(zod@4.6.7)
       '@hono/node-server':
         specifier: catalog:hono
-        version: 2.1.5(hono@4.13.13)
+        version: 2.1.5(hono@4.13.28)
       '@hpcc-js/wasm-graphviz':
         specifier: catalog:externals
         version: 1.29.2
@@ -2633,7 +2633,7 @@ importers:
         version: 6.4.0(picomatch@4.0.7)
       hono:
         specifier: catalog:hono
-        version: 4.13.13
+        version: 4.13.28
       jiti:
         specifier: catalog:externals
         version: 2.7.0
@@ -7719,6 +7719,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -8095,6 +8096,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global@4.4.0:
     resolution: {integrity: sha512-wv/LAoHdRE3BeTGz53FAamhGlPLhlssK45usmGFThIi4XqnBmjKQ16u+RNbP7WvigRZDxUsM0J3gcQ5yicaL0w==}
@@ -8243,8 +8245,8 @@ packages:
     peerDependencies:
       hono: ^4.0.0
 
-  hono@4.13.13:
-    resolution: {integrity: sha512-CQ46U0ZkAGmbT/4UxdzzGJpacP2IeKgY4a5/tOI9AABbpOMfK739wfDXmv1usCk+3RkKj1hQy4/fjhiwa2xlrA==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   hookable@6.1.2:
@@ -11139,18 +11141,22 @@ packages:
   yuku-ast@0.19.0:
     resolution: {integrity: sha512-PyCsiScaelhxBGzL8dyeJkLqvRZycoh78R31Vrt/WqYrm0hMFoKwIw/X7Dx5mBKLWAMlV9I9HEyBOHnj2gZVyw==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-codegen@0.19.0:
     resolution: {integrity: sha512-uymAKHjDuaP4BEpkXC/BSLz4DUEF5oArZ5AuD3888nb2miChjWSgpPdojEJxm3pjpXkgUaCRJQyNAbnMN33wHg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod-to-json-schema@3.25.1:
     resolution: {integrity: sha512-pM/SU9d3YAggzi6MtR4h7ruuQlqKtad8e9S0fmxcMi+ueAK5Korys/aWcV9LIIHTVbj01NdzxcnXSN+O74ZIVA==}
@@ -12441,25 +12447,25 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@hono/mcp@0.3.2(@modelcontextprotocol/sdk@1.32.1(supports-color@10.1.0)(zod@4.6.7))(hono-rate-limiter@0.5.3(hono@4.13.13)(unstorage@1.17.5))(hono@4.13.13)(zod@4.6.7)':
+  '@hono/mcp@0.3.2(@modelcontextprotocol/sdk@1.32.1(supports-color@10.1.0)(zod@4.6.7))(hono-rate-limiter@0.5.3(hono@4.13.28)(unstorage@1.17.5))(hono@4.13.28)(zod@4.6.7)':
     dependencies:
       '@modelcontextprotocol/sdk': 1.32.1(supports-color@10.1.0)(zod@4.6.7)
-      hono: 4.13.13
-      hono-rate-limiter: 0.5.3(hono@4.13.13)(unstorage@1.17.5)
+      hono: 4.13.28
+      hono-rate-limiter: 0.5.3(hono@4.13.28)(unstorage@1.17.5)
       pkce-challenge: 5.0.1
       zod: 4.6.7
 
-  '@hono/node-server@2.1.5(hono@4.13.13)':
+  '@hono/node-server@2.1.5(hono@4.13.28)':
     dependencies:
-      hono: 4.13.13
+      hono: 4.13.28
 
-  '@hono/oauth-providers@0.9.1(hono@4.13.13)':
+  '@hono/oauth-providers@0.9.1(hono@4.13.28)':
     dependencies:
-      hono: 4.13.13
+      hono: 4.13.28
 
-  '@hono/zod-validator@0.9.1(hono@4.13.13)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.28)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.13
+      hono: 4.13.28
       zod: 4.6.7
 
   '@hpcc-js/wasm-graphviz@1.29.2': {}
@@ -13033,7 +13039,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.1(supports-color@10.1.0)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.5(hono@4.13.13)
+      '@hono/node-server': 2.1.5(hono@4.13.28)
       ajv: 8.20.0
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -13043,7 +13049,7 @@ snapshots:
       eventsource-parser: 3.0.6
       express: 5.2.1(supports-color@10.1.0)
       express-rate-limit: 8.3.1(express@5.2.1(supports-color@10.1.0))
-      hono: 4.13.13
+      hono: 4.13.28
       jose: 6.1.3
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -16173,19 +16179,19 @@ snapshots:
       minimalistic-assert: 1.0.1
       minimalistic-crypto-utils: 1.0.1
 
-  hono-rate-limiter@0.5.3(hono@4.13.13)(unstorage@1.17.5):
+  hono-rate-limiter@0.5.3(hono@4.13.28)(unstorage@1.17.5):
     dependencies:
-      hono: 4.13.13
+      hono: 4.13.28
     optionalDependencies:
       unstorage: 1.17.5
 
-  hono-sessions@0.8.1(hono@4.13.13):
+  hono-sessions@0.8.1(hono@4.13.28):
     dependencies:
-      hono: 4.13.13
+      hono: 4.13.28
       iron-webcrypto: 1.2.1
       ohash: 2.0.12
 
-  hono@4.13.13: {}
+  hono@4.13.28: {}
 
   hookable@6.1.2: {}
 
